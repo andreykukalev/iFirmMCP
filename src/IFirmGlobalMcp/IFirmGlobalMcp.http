@@ -1,0 +1,26 @@
+### Get list of tools
+POST http://localhost:5234/mcp
+Accept: application/json, text/event-stream
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": "1",
+  "method": "tools/list"
+}
+### Index document file
+POST http://localhost:5234/mcp
+Accept: application/json, text/event-stream
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": "1",
+  "method": "tools/call",
+  "params": {
+    "name": "index_document_file",
+    "arguments": {
+      "documentFileName": "Emma Wilson/Expense Report.txt"
+    }
+  }
+}
